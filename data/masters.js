@@ -77,7 +77,8 @@ var MASTERS_DATA = [
     prices: [
       {
         service: { ru: 'Мужская стрижка', es: 'Corte masculino', en: 'Men’s haircut' },
-        price: '$ 700'
+        note: { ru: 'от', es: 'desde', en: 'from' },
+        price: '$ 800'
       },
       {
         service: { ru: 'Женская стрижка', es: 'Corte femenino', en: 'Women’s haircut' },
