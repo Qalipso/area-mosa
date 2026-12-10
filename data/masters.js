@@ -153,7 +153,175 @@ var MASTERS_DATA = [
         price: '$ 2.000'
       }
     ]
+  },
+
+  {
+    "id": "betti-menendez",
+    "photo": "images/masters/betti-menendez.jpg",
+    "works": [
+      "images/works/betti-menendez-1.jpg",
+    "images/works/betti-menendez-2.jpg",
+    "images/works/betti-menendez-3.jpg"
+    ],
+    "name": {
+      "ru": "Betti Menéndez",
+      "es": "Betti Menéndez",
+      "en": "Betti Menéndez"
+    },
+    "role": {
+      "ru": "Колорист · стилист-парикмахер",
+      "es": "Colorista · estilista",
+      "en": "Colorist · Hair Stylist"
+    },
+    "desc": {
+      "ru": "AirTouch, Shatush, мелирование, мужские и женские стрижки, укладки. Стоимость сложного окрашивания зависит от длины, густоты и исходного состояния волос.",
+      "es": "AirTouch, Shatush, mechas, cortes para hombre y mujer y peinados. El precio de las coloraciones complejas depende del largo, la densidad y el estado inicial del cabello.",
+      "en": "AirTouch, Shatush, highlights, men’s and women’s haircuts and styling. Complex coloring prices depend on hair length, density and initial condition."
+    },
+    "tags": {
+      "ru": [
+        "Окрашивание",
+        "Стрижки",
+        "Укладки"
+      ],
+      "es": [
+        "Coloración",
+        "Cortes",
+        "Peinados"
+      ],
+      "en": [
+        "Coloring",
+        "Haircuts",
+        "Styling"
+      ]
+    },
+    "prices": [
+      {
+        "service": {
+          "ru": "AirTouch / Shatush / мелирование",
+          "es": "AirTouch / Shatush / mechas",
+          "en": "AirTouch / Shatush / highlights"
+        },
+        "note": {
+          "ru": "от",
+          "es": "desde",
+          "en": "from"
+        },
+        "price": "$ 9.100"
+      },
+      {
+        "service": {
+          "ru": "Контуринг / частичное мелирование",
+          "es": "Contouring / mechas parciales",
+          "en": "Contouring / partial highlights"
+        },
+        "note": {
+          "ru": "от",
+          "es": "desde",
+          "en": "from"
+        },
+        "price": "$ 6.700"
+      },
+      {
+        "service": {
+          "ru": "Окрашивание в один тон",
+          "es": "Coloración en un tono",
+          "en": "Single-process color"
+        },
+        "note": {
+          "ru": "от",
+          "es": "desde",
+          "en": "from"
+        },
+        "price": "$ 2.800"
+      },
+      {
+        "service": {
+          "ru": "Окрашивание корней",
+          "es": "Coloración de raíces",
+          "en": "Root coloring"
+        },
+        "note": {
+          "ru": "от",
+          "es": "desde",
+          "en": "from"
+        },
+        "price": "$ 2.500"
+      },
+      {
+        "service": {
+          "ru": "Блондирование + тонирование",
+          "es": "Decoloración + matización",
+          "en": "Lightening + toning"
+        },
+        "note": {
+          "ru": "от",
+          "es": "desde",
+          "en": "from"
+        },
+        "price": "$ 6.700"
+      },
+      {
+        "service": {
+          "ru": "Тонирование",
+          "es": "Matización",
+          "en": "Toning"
+        },
+        "note": {
+          "ru": "от",
+          "es": "desde",
+          "en": "from"
+        },
+        "price": "$ 2.700"
+      },
+      {
+        "service": {
+          "ru": "Женская стрижка",
+          "es": "Corte femenino",
+          "en": "Women’s haircut"
+        },
+        "price": "$ 1.400"
+      },
+      {
+        "service": {
+          "ru": "Мужская стрижка",
+          "es": "Corte masculino",
+          "en": "Men’s haircut"
+        },
+        "price": "$ 1.000"
+      },
+      {
+        "service": {
+          "ru": "Укладка на браш",
+          "es": "Brushing",
+          "en": "Blow-dry styling"
+        },
+        "price": "$ 700"
+      },
+      {
+        "service": {
+          "ru": "Укладка на плойку",
+          "es": "Peinado con ondas",
+          "en": "Curling iron styling"
+        },
+        "price": "$ 1.300"
+      },
+      {
+        "service": {
+          "ru": "Консультация колориста",
+          "es": "Consulta de color",
+          "en": "Color consultation"
+        },
+        "price": "$ 0",
+        "note": {
+          "ru": "Бесплатно",
+          "es": "Sin costo",
+          "en": "Free"
+        }
+      }
+    ]
   }
 
   /* Добавить нового мастера — скопируй блок выше, измени id и данные */
 ];
+
